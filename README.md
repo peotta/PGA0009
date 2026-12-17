@@ -34,19 +34,40 @@ Estudo dos fundamentos da segurança da informação, abrangendo conceitos, impo
 
 ## 4. Cronograma
 
-| Aula | Tema |
-|:----:|:-----|
-| 01 | Introdução aos Fundamentos de Segurança da Informação |
-| 02 | Principais Ameaças à Segurança da Informação |
-| 03 | Gestão de Identidade e Acesso |
-| 04 | Criptografia |
-| 05 | Segurança em Redes |
-| 06 | Sistemas de Detecção e Prevenção (IDS/IPS) |
-| 07 | Monitoramento de Redes e Sistemas |
-| 08 | Centro de Operações de Segurança (SOC) |
-| 09 | Backup e Recuperação |
-| 10 | Security by Design |
-| 11 | Tendências e Desafios + Estudos de Caso |
+- **Período letivo:** 18/03/2027 a 20/05/2027, com 10 encontros.
+- **Horário:** quintas-feiras, das 19h00 às 22h00.
+
+| Encontro | Data | Atividade |
+|:--------:|:----:|:----------|
+| 01 | 18/03/2027 | Aula 01: Introdução aos Fundamentos de Segurança da Informação (apresentação da disciplina) |
+| 02 | 25/03/2027 | Aula 02: Principais Ameaças à Segurança da Informação |
+| 03 | 01/04/2027 | Aula 03: Gestão de Identidade e Acesso |
+| 04 | 08/04/2027 | Aula 04: Criptografia |
+| 05 | 15/04/2027 | Aula 05: Segurança em Redes |
+| 06 | 22/04/2027 | Aula 06: Sistemas de Detecção e Prevenção (IDS/IPS) e Monitoramento de Redes e Sistemas |
+| 07 | 29/04/2027 | Aula 07: Centro de Operações de Segurança (SOC) |
+| 08 | 06/05/2027 | Seminários 1 e 2 |
+| 09 | 13/05/2027 | Seminários 3 e 4 |
+| 10 | 20/05/2027 | Seminários 5 e 6 |
+
+Não há aula em 27/05/2027 (Corpus Christi).
+
+### 4.1 Seminários
+
+Os seminários ocupam os encontros de 06/05, 13/05 e 20/05/2027, com duas apresentações por encontro. A data de apresentação de cada grupo é definida por sorteio. Cada grupo escolhe o tema a partir da lista de temas sugeridos:
+
+1. Backup e Recuperação.
+2. *Security by Design*.
+3. Tendências e Desafios, com estudos de caso.
+4. IA generativa a serviço do atacante: *phishing*, *deepfakes* e engenharia social.
+5. IA na defesa: detecção de anomalias, SOC e resposta a incidentes.
+6. Agentes de IA e automação no SOC (SOAR).
+7. Segurança de aplicações com modelos de linguagem (LLM): injeção de *prompt* e OWASP Top 10 para LLM.
+8. Ataques a modelos de IA: envenenamento de dados, evasão e extração de modelos (MITRE ATLAS).
+9. Privacidade e proteção de dados pessoais em sistemas de IA (LGPD).
+10. Governança e regulação da IA: NIST AI RMF, AI Act europeu e PL 2338/2023.
+11. IA aplicada à inteligência de ameaças (*threat intelligence*).
+12. Tema à escolha do grupo.
 
 Qualquer modificação será avisada em sala de aula.
 
@@ -64,7 +85,7 @@ Qualquer modificação será avisada em sala de aula.
 **Média Final (MF) = 0,5 × TD + 0,5 × Prova**
 
 - **TD:** média ponderada das atividades dinâmicas em grupo (até 5 alunos), realizadas no Microsoft Teams no dia e horário da aula. Somente os alunos presentes são avaliados; ausências sem justificativa recebem nota zero.
-- **Prova:** realizada presencialmente.
+- **Prova:** presencial, conforme o calendário do curso, englobando outras disciplinas. Não ocorre nos encontros da disciplina.
 
 Aprovação com menção igual ou superior a MM e frequência mínima de 75%.
 
