@@ -10,7 +10,7 @@
 ---
 ## 1. Ementa
 
-Estudo dos fundamentos da segurança da informação, abrangendo conceitos, importância estratégica e evolução histórica das ameaças cibernéticas. Análise das principais ameaças e vulnerabilidades em sistemas computacionais e redes, incluindo *malware*, *phishing*, *ransomware* e engenharia social. Exploração de mecanismos de proteção baseados em gestão de identidade e acesso, criptografia, segurança em redes, sistemas de detecção e prevenção de intrusões. Discussão sobre monitoramento contínuo, análise de *logs* e operação de Centros de Operações de Segurança (SOC). Abordagem de estratégias de *backup*, recuperação e continuidade de negócios. Introdução aos princípios de *security by design* e integração da segurança no ciclo de desenvolvimento de software. Reflexão sobre tendências emergentes, desafios futuros e papel da conformidade regulatória. Aplicações práticas por meio de estudos de caso e cenários simulados de incidentes de segurança.
+Estudo dos fundamentos da segurança da informação, abrangendo conceitos, importância estratégica e evolução histórica das ameaças cibernéticas. Análise das principais ameaças e vulnerabilidades em sistemas computacionais e redes, incluindo *malware*, *phishing*, *ransomware* e engenharia social. Exploração de mecanismos de proteção baseados em gestão de identidade e acesso, criptografia e segurança em redes. Sistemas de detecção e prevenção de intrusões (IDS/IPS), monitoramento contínuo de redes e sistemas, análise de *logs* e resposta a incidentes. Operação de Centros de Operações de Segurança (SOC): papéis, processos e procedimentos. Seminários em grupo sobre *backup*, recuperação e continuidade de negócios, *security by design*, tendências emergentes e aplicações da inteligência artificial (IA) à cibersegurança, incluindo governança, regulação e conformidade. Aplicações práticas por meio de estudos de caso e cenários simulados de incidentes de segurança.
 
 ---
 
@@ -18,17 +18,17 @@ Estudo dos fundamentos da segurança da informação, abrangendo conceitos, impo
 
 - Apresentar os conceitos fundamentais da segurança da informação, sua importância e impacto nas organizações.
 - Explorar as principais ameaças, vulnerabilidades e mecanismos de defesa em sistemas computacionais e redes.
-- Desenvolver competências em análise de incidentes, monitoramento, resposta e mitigação de riscos.
-- Integrar práticas de segurança desde o desenvolvimento de sistemas até a operação em ambientes corporativos.
+- Desenvolver competências em detecção de intrusões, monitoramento, análise de incidentes, resposta e mitigação de riscos no contexto de um SOC.
+- Discutir, por meio de seminários, temas complementares como continuidade de negócios, *security by design* e aplicações da IA à cibersegurança.
 
 ## 3. Competências Desenvolvidas
 
 - Reconhecimento das ameaças e vulnerabilidades mais comuns.
 - Aplicação de técnicas de autenticação, controle de acesso e criptografia.
+- Compreensão do funcionamento de *firewalls*, VPN e sistemas de detecção e prevenção de intrusões (IDS/IPS) na defesa de redes.
 - Análise crítica de *logs*, eventos e cenários de ataque.
-- Planejamento de estratégias de *backup*, recuperação e continuidade de negócios.
 - Compreensão do papel do SOC e do monitoramento em tempo real.
-- Capacidade de aplicar princípios de *security by design* em sistemas e softwares.
+- Pesquisa e apresentação, em seminário, de um tema de segurança da informação ou de IA aplicada à cibersegurança.
 
 ---
 
