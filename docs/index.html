@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plano de Ensino PGA0009 · 2027/1</title>
+<meta name="description" content="Plano de ensino de Gestão de Operações de Segurança (PGA0009), semestre 2027/1, UnB.">
+<style>
+:root{--azul:#003366;--verde:#006633;--verde-esc:#004d26;--teal:#0B6E80;--ambar:#A8500A;
+--tinta:#1d2733;--suave:#5b6776;--linha:#d9dee5;--fundo:#fff;--painel:#f3f6fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:56px}
+body{margin:0;font:16px/1.6 "Inter","Segoe UI",system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fundo)}
+a{color:var(--azul)}
+table.pagina,.pagina>thead,.pagina>tbody,.pagina>tfoot,.pagina tr,.pagina td{display:block;width:100%;padding:0;margin:0;border:0}
+.topo{background:#fff;border-bottom:1px solid var(--linha)}
+.topo-in{max-width:960px;margin:0 auto;padding:10px 20px;display:flex;align-items:center;gap:14px}
+.logo{height:46px;width:auto;display:block}
+.topo-txt{display:flex;flex-direction:column;line-height:1.25;flex:1;min-width:0}
+.topo-txt b{color:var(--azul);font-size:.95rem}.topo-txt span{color:var(--suave);font-size:.8rem}
+.topo-cod{text-align:right;line-height:1.2;border-right:3px solid var(--verde);padding-right:12px}
+.topo-cod b{display:block;color:var(--azul);font-size:1.05rem}.topo-cod span{font-size:.8rem;color:var(--suave)}
+.logo-ft-txt{font-weight:700;color:var(--azul);font-size:.8rem;line-height:1.15;border-left:3px solid var(--verde);padding-left:8px}
+.logo-composto{height:34px}
+.temas{list-style:none;padding:0;margin:12px 0;display:grid;gap:6px;counter-reset:t}
+.temas li{display:flex;gap:12px;align-items:baseline;background:var(--painel);border-left:6px solid var(--c);border-radius:0 8px 8px 0;padding:8px 14px;break-inside:avoid}
+.temas li b{min-width:68px;color:var(--c);font-weight:800}
+.temas .desc{display:block;font-size:.85rem;color:#4a5668;margin-top:2px}
+.baixar{display:inline-block;margin-top:14px;padding:8px 16px;border:2px solid #fff;border-radius:8px;color:#fff;text-decoration:none;font-weight:600;font-size:.9rem}
+.baixar:hover{background:#fff;color:var(--azul)}
+.labs-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px;margin:12px 0}
+.lab-card{display:flex;flex-direction:column;gap:4px;text-decoration:none;color:var(--tinta);background:var(--painel);border-left:6px solid var(--c);border-radius:0 10px 10px 0;padding:10px 14px}
+.lab-card:hover{background:#e6edf6}
+.lab-n{font-weight:800;color:var(--c);font-size:.85rem;text-transform:uppercase;letter-spacing:.04em}
+.lab-t{font-weight:600;line-height:1.3}
+.lab-go{display:flex;justify-content:space-between;gap:8px;font-size:.8rem;color:var(--azul);margin-top:auto;padding-top:4px}
+.lab-tag{background:var(--c);color:#fff;border-radius:4px;padding:0 6px;font-size:.7rem;font-weight:700}
+.rodape p{margin:0}
+.capa{background:var(--azul);color:#fff;border-bottom:6px solid var(--verde)}
+.capa-in{max-width:960px;margin:0 auto;padding:44px 20px 36px}
+.inst{margin:0;font-size:.85rem;letter-spacing:.04em;text-transform:uppercase;opacity:.85}
+.cod{margin:18px 0 0;font-weight:600;color:#9fe0b2}
+h1{margin:4px 0 8px;font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.15}
+.sub{margin:0;opacity:.9}
+.nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:1px solid var(--linha);display:flex;gap:4px;overflow-x:auto;padding:0 12px;justify-content:center}
+.nav a{padding:14px 12px;text-decoration:none;color:var(--suave);font-weight:600;font-size:.9rem;white-space:nowrap;border-bottom:3px solid transparent}
+.nav a:hover{color:var(--azul);border-color:var(--verde)}
+main{max-width:960px;margin:0 auto;padding:8px 20px 40px}
+section{padding:28px 0 8px}
+h2{margin:0 0 14px;font-size:1.55rem;color:var(--azul);padding-bottom:8px;border-bottom:3px solid var(--verde);display:inline-block}
+h3{margin:22px 0 8px;font-size:1.05rem;color:var(--verde-esc)}
+h4{margin:0 0 6px;font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--suave)}
+p{margin:0 0 12px}
+ul{margin:0 0 12px;padding-left:1.2rem}li{margin:4px 0}
+ul.marca{list-style:none;padding:0}
+ul.marca li{padding-left:22px;position:relative}
+ul.marca li:before{content:"";position:absolute;left:2px;top:.6em;width:9px;height:9px;border-radius:2px;background:var(--verde)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
+.card{background:var(--painel);border-radius:10px;padding:14px 16px;border-top:4px solid var(--azul)}
+.card span{display:block;font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--suave)}
+.card b{display:block;font-size:1.02rem;margin:2px 0}
+.card small{color:var(--suave);word-break:break-word}
+.destaques{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:14px 0}
+.num{text-align:center;padding:14px 8px;border-radius:10px;background:var(--azul);color:#fff}
+.num:nth-child(even){background:var(--verde)}
+.num b{display:block;font-size:1.8rem;line-height:1.1}.num span{font-size:.82rem;opacity:.92}
+.link{margin-top:6px}
+.rot{margin:14px 0 6px;font-size:.78rem;text-transform:uppercase;letter-spacing:.06em;color:var(--suave)}
+.progressao{display:flex;flex-wrap:wrap;gap:4px}
+.prog{color:#fff;padding:8px 10px;border-radius:6px;min-width:118px;font-size:.78rem;line-height:1.3}
+.prog b{display:block;font-size:.95rem}.prog span{display:block;white-space:normal;overflow-wrap:anywhere}
+.destaque{font-size:1.1rem;background:var(--painel);border-left:5px solid var(--verde);padding:14px 18px;border-radius:0 10px 10px 0}
+details{margin-top:14px;border:1px solid var(--linha);border-radius:10px;padding:4px 16px}
+summary{cursor:pointer;font-weight:600;color:var(--azul);padding:10px 0}
+.fluxo{display:flex;align-items:stretch;gap:8px;margin:6px 0 16px;flex-wrap:wrap}
+.passo{flex:1;min-width:150px;background:var(--painel);border-radius:10px;padding:12px 14px;border-bottom:4px solid var(--verde)}
+.passo b{display:block;color:var(--azul)}.passo span{display:block;font-weight:600}.passo small{color:var(--suave)}
+.seta{align-self:center;font-size:1.5rem;color:var(--verde);font-weight:700}
+.modulo{border:1px solid var(--linha);border-left:8px solid var(--c);border-radius:10px;margin:0 0 16px;overflow:hidden;break-inside:avoid}
+.modulo header{display:flex;gap:14px;align-items:center;background:var(--c);color:#fff;padding:10px 16px}
+.modulo h3{margin:0;color:#fff;font-size:1.05rem}.per{margin:0;font-size:.85rem;opacity:.92}
+.mod-n{font-weight:800;font-size:1.3rem;border:2px solid #fff;border-radius:8px;padding:2px 9px}
+.mod-corpo{display:grid;grid-template-columns:1fr 1fr;gap:6px 24px;padding:14px 16px 4px}
+.resultado{margin:0;padding:10px 16px 14px;color:var(--suave);font-size:.95rem}
+ul.labs{list-style:none;padding:0}
+.m0{--c:#5b6776}.m1{--c:var(--azul)}.m2{--c:var(--verde)}.m3{--c:var(--teal)}.m4{--c:var(--ambar)}.m5{--c:#6a3da8}
+.prog{background:var(--c)}
+.legenda{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.lg{background:var(--c);color:#fff;font-size:.78rem;padding:3px 10px;border-radius:999px;font-weight:600}
+.crono{border:1px solid var(--linha);border-radius:10px;overflow:hidden}
+.semana{display:grid;grid-template-columns:78px 1fr 1fr;gap:0;border-top:1px solid var(--linha)}
+.semana.cab{background:var(--azul);color:#fff;font-weight:600;font-size:.85rem;border-top:0}
+.semana.cab div{padding:9px 12px}
+.sem-n{background:var(--painel);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 4px;font-size:.7rem;color:var(--suave);text-transform:uppercase}
+.sem-n b{font-size:1.2rem;color:var(--azul);line-height:1.1}.sem-n small{text-transform:none}
+.slot{padding:9px 12px;border-left:5px solid var(--c);border-right:1px solid var(--linha);background:#fff}
+.slot-topo{display:flex;gap:8px;align-items:center;flex-wrap:wrap;font-size:.76rem;color:var(--suave)}
+.chip{background:var(--c);color:#fff;border-radius:4px;padding:1px 7px;font-weight:700;font-size:.7rem;text-transform:uppercase;letter-spacing:.03em}
+.aula{margin-left:auto}
+.slot-corpo{font-size:.9rem;margin-top:3px;line-height:1.35}
+.desc{display:block;font-size:.84rem;color:var(--suave);margin-top:2px;line-height:1.35}
+.nota{display:block;font-size:.78rem;color:var(--suave);margin-top:2px}
+.tipo-feriado{background:repeating-linear-gradient(45deg,#fff,#fff 8px,#f3f3f3 8px,#f3f3f3 16px);--c:#8a8f98}
+.tipo-feriado .slot-corpo{color:var(--suave)}
+.tipo-entrega{--c:#b3261e;background:#fdf1f0}.tipo-revisao{--c:#6a3da8;background:#f6f1fc}
+.tipo-atendimento{background:#f7f8fa}
+.vazio{padding:9px 12px;color:var(--suave)}
+.duas{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.quadro{background:var(--painel);border-radius:10px;padding:4px 18px 8px;border-top:4px solid var(--verde)}
+.alerta{margin:16px 0;padding:12px 16px;border:2px solid #b3261e;border-left-width:6px;border-radius:6px;background:#fdf1f0;break-inside:avoid}.alerta h3{margin:0 0 6px;color:#b3261e}.alerta ul{margin:0;padding-left:20px}.alerta li{margin:4px 0}
+.aviso{margin-top:14px;font-size:.92rem;color:var(--suave);border-left:4px solid var(--azul);padding-left:12px}
+footer{background:var(--azul);color:#cfe0f5;text-align:center;padding:16px;font-size:.85rem}
+footer p{margin:0}
+.mod-corpo.um{grid-template-columns:1fr}
+.duas.uma{grid-template-columns:1fr}
+.lin{display:grid;grid-template-columns:48px 92px 44px 1fr;border-top:1px solid var(--linha);font-size:.9rem;align-items:start}
+.lin>div{padding:8px 10px}
+.lin.cab{background:var(--azul);color:#fff;font-weight:600;border-top:0}
+.lin .ln{text-align:center;font-weight:700;color:var(--azul)}
+.lin:not(.cab){border-left:5px solid var(--c)}
+.lin .chip{margin-right:6px}
+.lin.tipo-feriado{background:repeating-linear-gradient(45deg,#fff,#fff 8px,#f3f3f3 8px,#f3f3f3 16px);--c:#8a8f98;color:var(--suave)}
+.lin.tipo-entrega{--c:#b3261e;background:#fdf1f0}.lin.tipo-revisao,.lin.tipo-reposicao{--c:#6a3da8;background:#f6f1fc}
+.lin.tipo-atendimento{background:#f7f8fa}
+.pesos{display:grid;gap:8px;margin:12px 0}
+.pe-i{display:flex;gap:14px;align-items:center;background:var(--painel);border-left:5px solid var(--verde);border-radius:0 10px 10px 0;padding:10px 14px}
+.pe-i>div{flex:1}.pe-i p{margin:2px 0 0;font-size:.9rem;color:var(--suave)}
+.pe-i span{font-weight:800;font-size:1.4rem;color:var(--azul)}
+@media(max-width:720px){
+ .lin{grid-template-columns:36px 1fr}.lin.cab{display:none}.lin>div:nth-child(3){display:none}
+ .mod-corpo,.duas{grid-template-columns:1fr}
+ .semana{grid-template-columns:46px 1fr}.semana.cab{display:none}
+ .semana .sem-n{grid-row:span 2}.sem-n span{display:none}
+ .progressao{flex-direction:column}
+ .seta{display:none}
+}
+@media print{
+ @page{size:A4;margin:12mm 12mm 16mm;@bottom-right{content:"Página " counter(page) " de " counter(pages);font:8pt "Segoe UI",sans-serif;color:#5b6776}}
+ table.pagina{display:table;border-collapse:collapse}
+ .pagina>thead{display:table-header-group}.pagina>tbody{display:table-row-group}.pagina>tfoot{display:table-footer-group}
+ .pagina tr{display:table-row}.pagina td{display:table-cell;vertical-align:top}
+ .topo{border-bottom:2px solid var(--verde);margin-bottom:4mm}
+ .topo-in{max-width:none;padding:0 0 3mm}
+ .logo{height:12mm}
+ .rodape{background:none;color:#5b6776;text-align:left;padding:0;border-top:1px solid var(--linha);font-size:8pt;margin-top:4mm}
+ .rodape p{padding-top:1.5mm}
+ body{font-size:10.5pt;line-height:1.45;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .nav{display:none}.capa-in{padding:22px 16px 18px}
+ main{max-width:none;padding:0}
+ section{padding-top:14px}
+ h2,h3,h4{break-after:avoid-page;page-break-after:avoid}
+ section>h2+*,h2+*,h3+*,h4+*{break-before:avoid-page;page-break-before:avoid}
+ .semana,.lin,.pe-i,.card,.passo,.quadro,details{break-inside:avoid}
+ .modulo.longo{break-inside:auto}
+ .semana.cab{position:static}
+ details{border:0;padding:0}
+ details>*{display:block}
+ #cronograma{break-before:page}
+}
+</style>
+</head>
+<body>
+<table class="pagina"><thead><tr><td>
+<div class="topo">
+  <div class="topo-in">
+    <img class="logo logo-unb" src="data:image/jpeg;base64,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" alt="Universidade de Brasília">
+    <div class="topo-txt"><b>Universidade de Brasília (UnB)</b><span>Faculdade de Administração, Contabilidade, Economia e Gestão de Políticas Públicas (FACE) · Programa de Pós-Graduação Profissional em Administração Pública (PGAP)</span></div>
+    <div class="topo-cod"><b>PGA0009</b><span>2027/1</span></div>
+    <span class="logo-ft-txt">Faculdade de<br>Administração (FACE)</span>
+  </div>
+</div>
+</td></tr></thead><tbody><tr><td>
+<header class="capa">
+  <div class="capa-in">
+    <p class="cod">PGA0009 · 2027/1</p>
+    <h1>Gestão de Operações de Segurança</h1>
+    <p class="sub">Plano de Ensino · MBA em Privacidade e Segurança da Informação (especialização lato sensu) · 40 h</p>
+  </div>
+</header>
+<nav class="nav" aria-label="Seções"><a href="#resumo">Resumo</a><a href="#objetivos">Objetivos</a><a href="#ementa">Ementa</a><a href="#metodo">Metodologia</a><a href="#programa">Programa</a><a href="#cronograma">Cronograma</a><a href="#avaliacao">Avaliação</a><a href="#bibliografia">Bibliografia</a></nav>
+<main>
+
+<section id="resumo">
+  <h2>Resumo da disciplina</h2>
+  <div class="cards"><div class="card"><span>Professor</span><b>Prof. Dr. Laerte Peotta de Melo</b><small><a href="mailto:peotta@gmail.com">peotta@gmail.com</a> · <a href="mailto:laerte.melo@unb.br">laerte.melo@unb.br</a></small></div><div class="card"><span>Horário</span><b>Quinta-feira</b><small></small></div><div class="card"><span>Período letivo</span><b>18/03/2027 a 20/05/2027</b><small>10 encontros</small></div><div class="card"><span>Curso</span><b>MBA em Privacidade e Segurança da Informação (especialização lato sensu)</b><small>40 h</small></div><div class="card"><span>Local</span><b>A definir</b><small></small></div></div>
+  <div class="destaques"><div class="num"><b>7 + 6</b><span>aulas e seminários</span></div><div class="num"><b>50%</b><span>atividades dinâmicas em grupo (TD)</span></div><div class="num"><b>50%</b><span>prova presencial</span></div><div class="num"><b>MM</b><span>menção mínima e 75% de frequência</span></div></div>
+  <p class="link"><b>Material e roteiros:</b> <a href="https://github.com/peotta/PGA0009">https://github.com/peotta/PGA0009</a></p>
+  <div class="prog-wrap"><p class="rot">Progressão da disciplina</p><div class="progressao"><div class="prog m1" style="flex:2"><b>M1</b><span>Fundamentos e ameaças</span></div><div class="prog m2" style="flex:3"><b>M2</b><span>Proteção e defesa</span></div><div class="prog m3" style="flex:2"><b>M3</b><span>Operações de segurança</span></div><div class="prog m4" style="flex:3"><b>M4</b><span>Seminários</span></div></div></div>
+</section>
+
+<section id="objetivos">
+  <h2>Objetivos de aprendizagem</h2>
+  <p class="destaque">Apresentar os conceitos fundamentais da segurança da informação e desenvolver competências para analisar incidentes, monitorar ambientes, responder a ataques e mitigar riscos em organizações.</p>
+  <h3>Ao final, o estudante será capaz de</h3>
+  <ul class="marca"><li>Reconhecer as ameaças e vulnerabilidades mais comuns em sistemas computacionais e redes.</li><li>Aplicar técnicas de autenticação, controle de acesso e criptografia.</li><li>Analisar criticamente logs, eventos e cenários de ataque.</li><li>Planejar estratégias de backup, recuperação e continuidade de negócios.</li><li>Compreender o papel do Centro de Operações de Segurança (SOC) e do monitoramento em tempo real.</li><li>Aplicar princípios de security by design em sistemas e softwares.</li></ul>
+</section>
+
+<section id="ementa">
+  <h2>Ementa</h2>
+  <p>Estudo dos fundamentos da segurança da informação, abrangendo conceitos, importância estratégica e evolução histórica das ameaças cibernéticas. Análise das principais ameaças e vulnerabilidades em sistemas computacionais e redes, incluindo malware, phishing, ransomware e engenharia social. Exploração de mecanismos de proteção baseados em gestão de identidade e acesso, criptografia, segurança em redes, sistemas de detecção e prevenção de intrusões. Discussão sobre monitoramento contínuo, análise de logs e operação de Centros de Operações de Segurança (SOC). Abordagem de estratégias de backup, recuperação e continuidade de negócios. Introdução aos princípios de security by design e integração da segurança no ciclo de desenvolvimento de software. Reflexão sobre tendências emergentes, desafios futuros e papel da conformidade regulatória. Aplicações práticas por meio de estudos de caso e cenários simulados de incidentes de segurança.</p>
+</section>
+
+<section id="metodo">
+  <h2>Metodologia</h2>
+  
+  <p>Aulas expositivas dialogadas com uso de slides, quadro e demonstrações.</p><p>Discussão de estudos de caso reais.</p><p>Atividades em grupo baseadas em cenários práticos atuais.</p><p>Exercícios de análise de logs, políticas de segurança e arquitetura de sistemas.</p>
+</section>
+
+<section id="programa">
+  <h2>Programa por módulo</h2>
+  
+<article class="modulo m1">
+  <header><span class="mod-n">M1</span><div><h3>Fundamentos e Ameaças</h3>
+  <p class="per">18/03 a 25/03 · 2 aulas</p></div></header>
+  <div class="mod-corpo">
+    <div><h4>Conteúdo</h4><ul class=""><li>Introdução à segurança da informação: conceitos, importância e evolução das ameaças</li><li>Principais ameaças: malware, phishing, ransomware e engenharia social</li></ul></div>
+    <div><h4>Aulas</h4><ul class="labs"><li><b>Aula 1</b> Introdução aos Fundamentos de Segurança da Informação</li><li><b>Aula 2</b> Principais Ameaças à Segurança da Informação</li></ul></div>
+  </div>
+  
+</article>
+<article class="modulo m2">
+  <header><span class="mod-n">M2</span><div><h3>Proteção e Defesa</h3>
+  <p class="per">01/04 a 15/04 · 3 aulas</p></div></header>
+  <div class="mod-corpo">
+    <div><h4>Conteúdo</h4><ul class=""><li>Gestão de identidade e acesso: autenticação, autorização, Role-Based Access Control (RBAC), Single Sign-On (SSO) e autenticação multifator (MFA)</li><li>Fundamentos de criptografia: simétrica, assimétrica, protocolos e introdução à criptografia quântica</li><li>Segurança em redes: firewalls, Virtual Private Networks (VPN), segurança em Wi-Fi e defesa contra ataques distribuídos de negação de serviço (DDoS)</li></ul></div>
+    <div><h4>Aulas</h4><ul class="labs"><li><b>Aula 3</b> Gestão de Identidade e Acesso</li><li><b>Aula 4</b> Criptografia</li><li><b>Aula 5</b> Segurança em Redes</li></ul></div>
+  </div>
+  
+</article>
+<article class="modulo m3">
+  <header><span class="mod-n">M3</span><div><h3>Operações de Segurança</h3>
+  <p class="per">22/04 a 29/04 · 2 aulas</p></div></header>
+  <div class="mod-corpo">
+    <div><h4>Conteúdo</h4><ul class=""><li>Sistemas de detecção e prevenção de intrusões (IDS/IPS)</li><li>Monitoramento de redes e sistemas: análise de logs, alertas e resposta a incidentes</li><li>Centro de Operações de Segurança (SOC): papéis, processos e procedimentos</li></ul></div>
+    <div><h4>Aulas</h4><ul class="labs"><li><b>Aula 6</b> Sistemas de Detecção e Prevenção (IDS/IPS) e Monitoramento de Redes e Sistemas</li><li><b>Aula 7</b> Centro de Operações de Segurança (SOC)</li></ul></div>
+  </div>
+  
+</article>
+<article class="modulo m4">
+  <header><span class="mod-n">M4</span><div><h3>Seminários</h3>
+  <p class="per">06/05 a 20/05 · 3 encontros</p></div></header>
+  <div class="mod-corpo">
+    <div><h4>Temas sugeridos (escolhidos pelos grupos)</h4><ul class=""><li>Backup e recuperação: estratégias, políticas de retenção e testes de desastre</li><li>Security by Design: integração da segurança no ciclo de desenvolvimento</li><li>Tendências e desafios futuros em segurança da informação, com estudos de caso</li><li>IA generativa a serviço do atacante: phishing, deepfakes e engenharia social</li><li>IA na defesa: detecção de anomalias, SOC e resposta a incidentes</li><li>Agentes de IA e automação no SOC (SOAR)</li><li>Segurança de aplicações com modelos de linguagem (LLM): injeção de prompt e OWASP Top 10 para LLM</li><li>Ataques a modelos de IA: envenenamento de dados, evasão e extração de modelos (MITRE ATLAS)</li><li>Privacidade e proteção de dados pessoais em sistemas de IA (LGPD)</li><li>Governança e regulação da IA: NIST AI RMF, AI Act europeu e PL 2338/2023</li><li>IA aplicada à inteligência de ameaças (threat intelligence)</li><li>Tema à escolha do grupo</li></ul></div>
+    <div><h4>Encontros</h4><ul class="labs"><li><b>Seminários 1 e 2</b> Dois seminários, na ordem definida por sorteio</li><li><b>Seminários 3 e 4</b> Dois seminários, na ordem definida por sorteio</li><li><b>Seminários 5 e 6</b> Dois seminários, na ordem definida por sorteio</li></ul></div>
+  </div>
+  
+</article>
+</section>
+
+<section id="cronograma">
+  <h2>Calendário e sequência de aulas</h2>
+  <p>Aulas às quintas-feiras, de 18/03/2027 a 20/05/2027: 10 encontros, com 7 aulas e 3 encontros de seminários.</p><p>Seminários: 2 apresentações por encontro, em 06/05, 13/05 e 20/05. Cada grupo escolhe o tema a partir da lista de temas sugeridos no programa, que inclui temas de inteligência artificial (IA) e cibersegurança. A data de apresentação de cada grupo é definida por sorteio.</p><p>A prova presencial não ocorre nos encontros da disciplina: segue o calendário do curso e engloba outras disciplinas.</p><p>Qualquer modificação será avisada em sala de aula.</p>
+  <div class="legenda"><span class="lg m1">M1 Fundamentos e ameaças</span><span class="lg m2">M2 Proteção e defesa</span><span class="lg m3">M3 Operações de segurança</span><span class="lg m4">M4 Seminários</span></div>
+  <div class="crono"><div class="lin cab"><div>Aula</div><div>Data</div><div>Dia</div><div>Atividade</div></div><div class="lin tipo-aula m1"><div class="ln">1</div><div>18/03/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 1</strong> · Introdução aos Fundamentos de Segurança da Informação<span class="desc">Apresentação da disciplina</span></div></div><div class="lin tipo-aula m1"><div class="ln">2</div><div>25/03/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 2</strong> · Principais Ameaças à Segurança da Informação</div></div><div class="lin tipo-aula m2"><div class="ln">3</div><div>01/04/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 3</strong> · Gestão de Identidade e Acesso</div></div><div class="lin tipo-aula m2"><div class="ln">4</div><div>08/04/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 4</strong> · Criptografia</div></div><div class="lin tipo-aula m2"><div class="ln">5</div><div>15/04/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 5</strong> · Segurança em Redes</div></div><div class="lin tipo-aula m3"><div class="ln">6</div><div>22/04/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 6</strong> · Sistemas de Detecção e Prevenção (IDS/IPS) e Monitoramento de Redes e Sistemas</div></div><div class="lin tipo-aula m3"><div class="ln">7</div><div>29/04/2027</div><div>Qui</div><div><span class="chip">Aula</span> <strong>Aula 7</strong> · Centro de Operações de Segurança (SOC)</div></div><div class="lin tipo-seminario m4"><div class="ln">-</div><div>06/05/2027</div><div>Qui</div><div><span class="chip">Seminário</span> <strong>Seminários 1 e 2</strong> · Dois seminários, na ordem definida por sorteio</div></div><div class="lin tipo-seminario m4"><div class="ln">-</div><div>13/05/2027</div><div>Qui</div><div><span class="chip">Seminário</span> <strong>Seminários 3 e 4</strong> · Dois seminários, na ordem definida por sorteio</div></div><div class="lin tipo-seminario m4"><div class="ln">-</div><div>20/05/2027</div><div>Qui</div><div><span class="chip">Seminário</span> <strong>Seminários 5 e 6</strong> · Dois seminários, na ordem definida por sorteio</div></div></div>
+  
+</section>
+
+<section id="avaliacao">
+  <h2>Avaliação</h2>
+  <p>A avaliação considera a participação individual em sala, por meio de dinâmicas elaboradas e apresentadas a cada grupo de alunos, e uma prova presencial.</p>
+  <div class="pesos"><div class="pe-i"><div><b>Atividades dinâmicas em grupo (TD)</b><p>Média ponderada das atividades do grupo, com a nota atribuída a cada integrante. Grupos de até 5 alunos, na plataforma Microsoft Teams, no dia e horário da aula.</p></div><span>50%</span></div><div class="pe-i"><div><b>Prova</b><p>Prova presencial conforme o calendário do curso, englobando outras disciplinas.</p></div><span>50%</span></div></div>
+  <div class="duas uma"><div class="quadro"><h3>Como a nota é calculada</h3><p>Média Final (MF) = 0,5 × TD + 0,5 × Prova.</p><p><b>Aprovação:</b> Menção igual ou superior a MM e frequência mínima de 75%.</p></div></div>
+  <h3>Observações importantes</h3><ul class=""><li>Somente os alunos presentes no dia e hora da atividade são avaliados; ausências sem justificativa recebem nota zero.</li><li>Menções: SS (Superior) de 9,0 a 10,0; MS (Médio Superior) de 7,0 a 8,9; MM (Médio) de 5,0 a 6,9; MI (Médio Inferior) de 3,0 a 4,9; II (Inferior) de 1,0 a 2,9; SR (Sem Rendimento) igual a 0.</li><li>O uso de IA generativa é permitido como apoio ao aprendizado, com Declaração de Uso de IA Generativa quando houver influência relevante sobre o conteúdo, a análise ou as conclusões; é vedado em provas e avaliações individuais, salvo indicação expressa no enunciado. O estudante é responsável pela exatidão, autoria e originalidade de suas entregas (Resolução CNE/CP nº 1/2026, art. 10).</li><li>Resolução completa: Diretrizes para a Utilização da Inteligência Artificial – IA na Educação Brasileira, em todos os níveis, etapas e modalidades de ensino. <a href="https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf">acesse a resolução</a></li></ul>
+</section>
+
+<section id="bibliografia">
+  <h2>Bibliografia</h2>
+  <h3>Básica</h3><ul class=""><li>STALLINGS, William. Criptografia e segurança de redes: princípios e práticas. 6. ed. São Paulo: Pearson, 2015.</li><li>STALLINGS, William. Segurança de computadores: princípios e práticas. 2. ed. São Paulo: Campus, 2012.</li><li>KUROSE, James F.; ROSS, Keith W. Redes de computadores e a Internet: uma abordagem top-down. 8. ed. São Paulo: Pearson, 2021.</li></ul>
+  <h3>Complementar</h3><ul class=""><li>SCHNEIER, Bruce. Segurança.com: segredos e mentiras sobre a proteção na vida digital. 1. ed. Rio de Janeiro: Campus, 2001.</li><li>SCHNEIER, Bruce. Mentirosos e desajustados: viabilizando a confiança que a sociedade precisa para prosperar. Rio de Janeiro: Alta Books, 2014.</li><li>SCHNEIER, Bruce. Clique aqui para matar todo mundo: como sobreviver em um mundo hiperconectado. Tradução de Clavis Segurança da Informação. [S.l.]: Clavis Segurança da Informação, 2018.</li><li>COMER, Douglas E. Redes de computadores e Internet. 6. ed. Porto Alegre: Bookman, 2016.</li><li>COMER, Douglas E. Internetworking with TCP/IP: principles, protocols, and architecture. 6. ed. Upper Saddle River: Pearson, 2013.</li></ul>
+  <h3>Informações adicionais</h3><ul class=""><li>As datas e atividades podem ser ajustadas a critério do professor, conforme as necessidades da turma.</li></ul>
+</section>
+</main>
+</td></tr></tbody><tfoot><tr><td>
+<footer class="rodape"><p>Universidade de Brasília (UnB) · Programa de Pós-Graduação Profissional em Administração Pública (PGAP) · PGA0009 · 2027/1</p></footer>
+</td></tr></tfoot></table>
+</body>
+</html>
